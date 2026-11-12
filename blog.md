@@ -1,3 +1,10 @@
+- title: "GPULake: Pooling Fragmented GPUs for Many Coding Agents"
+  description: "GPULake pools a lab's scattered GPUs, from shared servers to owned machines and clouds, for many coding agents in sandboxes with no GPU. Agents submit short GPU jobs that carry their own files and software, so a GPU is held only while it computes. With real Claude Code and Codex agents, the median wait for a first GPU fell from 49 minutes to 0.4, and four agents sharing one L40 for five hours each beat SGLang on their task."
+  link:
+    url: https://github.com/Infini-AI-Lab/GPULake
+    blog: https://infini-ai-lab.github.io/GPULake/
+    display: GitHub
+  highlight: 1
 - title: "TVA: AI Agents Prove Triton Kernels Correct"
   description: "TVA is a Lean 4 library for proving Triton kernels correct. AI agents write the proofs in a sandbox, and Lean checks them. Agents proved all 41 claims we wrote with TVA, including 27 production kernels from SGLang, vLLM and flash-linear-attention."
   link:
