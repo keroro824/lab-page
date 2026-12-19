@@ -10,14 +10,6 @@
         </td>
     </tr>
     <tr>
-        <td><span class="date"><big><strong>2026</strong></big><br />June</span></td>
-        <td class="publication">
-            <span class="pubtitle"><a href="https://arxiv.org/abs/2606.08446">Sparrow: Sparse Rollout for Stable and Efficient Long-context RL of Large Language Models</a>.<span class="pub-topics"><span class="topic-badge topic-sparse"><i class="fas fa-brain"></i></span><span class="topic-badge topic-learning"><i class="fas fa-cogs"></i></span></span></span><br />
-            <span class="authors">Zhou, Yang; Sadhukhan, Ranajoy; Sun, Zhaofeng; Chen, Zhuoming; Kundu, Souvik; Dingliwal, Saket; Jayanthi, Sai Muralidhar; Galstyan, Aram; Zheng, Haizhong; Chen, Beidi</span><br />
-            <span class="venuetype"></span><span class="venue">Preprints</span><br />
-        </td>
-    </tr>
-    <tr>
         <td><span class="date"><big><strong>2026</strong></big><br />April</span></td>
         <td class="publication">
             <span class="pubtitle"><a href="https://arxiv.org/abs/2604.24658">The Last Human-Written Paper: Agent-Native Research Artifacts</a>.<span class="pub-topics"><span class="topic-badge topic-system"><i class="bi bi-gpu-card"></i></span></span></span><br />
@@ -146,6 +138,14 @@
         <td class="publication">
             <span class="pubtitle"><a href="https://arxiv.org/abs/2607.18171">FlashRT: Agent Harness for Guiding Agents to Deploy Real-Time Multimodal Applications</a>.<span class="pub-topics"><span class="topic-badge topic-system"><i class="bi bi-gpu-card"></i></span></span></span><br />
             <span class="authors">Agarwal, Krish; Chen, Zhuoming; Qin, Yanyuan; Gu, Zhenyu; Rudra, Atri; Chen, Beidi</span><br />
+            <span class="venuetype"></span><span class="venue">ICLR 2027</span><br />
+        </td>
+    </tr>
+    <tr>
+        <td><span class="date"><big><strong>2026</strong></big><br />June</span></td>
+        <td class="publication">
+            <span class="pubtitle"><a href="https://arxiv.org/abs/2606.08446">Sparrow: Sparse Rollout for Stable and Efficient Long-context RL of Large Language Models</a>.<span class="pub-topics"><span class="topic-badge topic-sparse"><i class="fas fa-brain"></i></span><span class="topic-badge topic-learning"><i class="fas fa-cogs"></i></span></span></span><br />
+            <span class="authors">Zhou, Yang; Sadhukhan, Ranajoy; Sun, Zhaofeng; Chen, Zhuoming; Kundu, Souvik; Dingliwal, Saket; Jayanthi, Sai Muralidhar; Galstyan, Aram; Zheng, Haizhong; Chen, Beidi</span><br />
             <span class="venuetype"></span><span class="venue">ICLR 2027</span><br />
         </td>
     </tr>
