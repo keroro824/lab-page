@@ -10,14 +10,6 @@
         </td>
     </tr>
     <tr>
-        <td><span class="date"><big><strong>2026</strong></big><br />July</span></td>
-        <td class="publication">
-            <span class="pubtitle"><a href="https://arxiv.org/abs/2607.18171">FlashRT: Agent Harness for Guiding Agents to Deploy Real-Time Multimodal Applications</a>.<span class="pub-topics"><span class="topic-badge topic-system"><i class="bi bi-gpu-card"></i></span></span></span><br />
-            <span class="authors">Agarwal, Krish; Chen, Zhuoming; Qin, Yanyuan; Gu, Zhenyu; Rudra, Atri; Chen, Beidi</span><br />
-            <span class="venuetype"></span><span class="venue">Preprints</span><br />
-        </td>
-    </tr>
-    <tr>
         <td><span class="date"><big><strong>2026</strong></big><br />June</span></td>
         <td class="publication">
             <span class="pubtitle"><a href="https://arxiv.org/abs/2606.08446">Sparrow: Sparse Rollout for Stable and Efficient Long-context RL of Large Language Models</a>.<span class="pub-topics"><span class="topic-badge topic-sparse"><i class="fas fa-brain"></i></span><span class="topic-badge topic-learning"><i class="fas fa-cogs"></i></span></span></span><br />
@@ -126,6 +118,14 @@
 <table class="table table-pubs">
     <tbody>
     <tr>
+        <td><span class="date"><big><strong>2026</strong></big><br />November</span></td>
+        <td class="publication">
+            <span class="pubtitle"><a href="https://arxiv.org/abs/2611.16591">Singularity-Bench: Can Agents Build Agents?</a>.<span class="pub-topics"><span class="topic-badge topic-system"><i class="bi bi-gpu-card"></i></span></span></span><br />
+            <span class="authors">Zhou, Yang*; Agarwal, Krish*; Chen, Zhuoming*; Wang, Zerui; Zhang, Zhenyu; Li, Wenshuang; Wei, Xinpeng; Zeng, Zhichen; Liu, Jingyu; Wang, Jue; Wu, Sen; Jiang, Ziheng; Dong, Zhen; Cai, Han; Yuan, Binhang; Sheng, Ying; Zhang, Ce; Li, Bo; Chen, Beidi</span><br />
+            <span class="venuetype"></span><span class="venue">ICLR 2027</span><br />
+        </td>
+    </tr>
+    <tr>
         <td><span class="date"><big><strong>2026</strong></big><br />August</span></td>
         <td class="publication">
             <span class="pubtitle"><a href="https://arxiv.org/abs/2608.28389">CamoDocs: A Poisoning Attack Against Retrieval-Augmented Language Models Using Camouflaged Documents</a>.<span class="pub-topics"><span class="topic-badge topic-system"><i class="bi bi-gpu-card"></i></span></span></span><br />
@@ -139,6 +139,14 @@
             <span class="pubtitle"><a href="https://arxiv.org/abs/2608.24024">Beyond Confidence: Test-Time Scaling for Multi-Turn Search Agents via Retrieval Grounding</a>.<span class="pub-topics"><span class="topic-badge topic-learning"><i class="fas fa-cogs"></i></span></span></span><br />
             <span class="authors">Kook, Hyunho; So, Junhyuk; Fu, Tianyu; Zheng, Haizhong; Chen, Beidi</span><br />
             <span class="venuetype"></span><span class="venue">EMNLP 2026 Findings</span><br />
+        </td>
+    </tr>
+    <tr>
+        <td><span class="date"><big><strong>2026</strong></big><br />July</span></td>
+        <td class="publication">
+            <span class="pubtitle"><a href="https://arxiv.org/abs/2607.18171">FlashRT: Agent Harness for Guiding Agents to Deploy Real-Time Multimodal Applications</a>.<span class="pub-topics"><span class="topic-badge topic-system"><i class="bi bi-gpu-card"></i></span></span></span><br />
+            <span class="authors">Agarwal, Krish; Chen, Zhuoming; Qin, Yanyuan; Gu, Zhenyu; Rudra, Atri; Chen, Beidi</span><br />
+            <span class="venuetype"></span><span class="venue">ICLR 2027</span><br />
         </td>
     </tr>
     <tr>

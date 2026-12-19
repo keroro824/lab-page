@@ -12,6 +12,14 @@
     blog: https://infini-ai-lab.github.io/TVA/
     display: GitHub
   highlight: 1
+- title: "Singularity-Bench: Can Agents Build Agents?"
+  description: "Singularity-Bench is an open-ended benchmark for autonomous AI development. Six end-to-end tasks span pre-training, mid-training, post-training, inference, the agent harness, and cluster orchestration. Each task requires agents to implement core systems from a minimal starting point and evaluates them against mature, human-engineered baselines on identical hardware. Our red-teaming exposes reward-hacking vulnerabilities in the Harbor framework, and Breakwater, our extension of Harbor, blocks every attack we tested."
+  authors: Yang Zhou*, Krish Agarwal*, Zhuoming Chen*, Zerui Wang, Zhenyu Zhang, Wenshuang Li, Xinpeng Wei, Zhichen Zeng, Jingyu Liu, Jue Wang, Sen Wu, Ziheng Jiang, Zhen Dong, Han Cai, Binhang Yuan, Ying Sheng, Ce Zhang, Bo Li, Beidi Chen
+  link:
+    url: https://arxiv.org/abs/2611.16591
+    blog: https://infini-ai-lab.github.io/singularity-bench/
+    display: arXiv
+  highlight: 1
 - title: "CompressionBench: How can your coding agents compress LLMs?"
   description: "LLM weights fill scarce GPU memory (HBM), and every generated token reads them again, which costs far more energy than the arithmetic they feed. CompressionBench asks coding agents to cut those bytes: given a BF16 checkpoint, a storage limit, one GPU, and eight hours, an agent must deliver compressed weights plus the inference code that runs them. Independent verification checks likelihood, answer accuracy, storage on disk and in GPU memory, and execution. Across six agents and six tasks, 29 of 36 models pass; agent-built models shrink 120B-class MoE models from ~240 GB to 32-48 GiB of GPU memory, on a single GPU at 2-4 bits per weight, and the best design per task stays within 3.4% of BF16 perplexity on average."
   authors: Xinrui Zhong, Zhifeng Li, Zhiming Wang, Yongqi Liu, Shanglin Yang, Yang Zhou, Zikun Li, Zhuoming Chen, Beidi Chen
@@ -28,11 +36,26 @@
     blog: https://infini-ai-lab.github.io/Server-Bench/
     display: arXiv
   highlight: 1
+- title: "FlashRT: Agent Harness for Guiding Agents to Deploy Real-Time Multimodal Applications"
+  description: Real-time multimodal applications each deserve their own serving systems. Multimodal applications are often quite complicated. Each sits at its own set of tradeoffs on key metrics like latency and throughput, and balancing these metrics can require different hardware budgets for each application. Each application also consists models compute that differently: autoregressive LLMs, diffusion transformers, etc. Ultimately, no shared serving stack can fit them all. Instead, we introduce FlashRT, an agent harness that guides a coding agent to customize a system for each application. From a plain user-provided reference, it directs the agent to develop a customized system to serve it. The specialization pays off: Across five real-time applications, on both NVIDIA B200 and AMD MI355X GPUs, FlashRT reaches up to 70× lower latency and 3.6× higher throughput, all with no hand-written serving code.
+  link:
+    url: https://arxiv.org/abs/2607.18171
+    blog: https://infini-ai-lab.github.io/flashrt-blog/
+    display: Arxiv
+  highlight: 1
 - title: "Vortex: Democratizing Sparse Attention"
   description: "Vortex is a lightweight, modular framework for building custom sparse attention algorithms for LLM inference. It exists to make it easy for researchers and engineers to prototype, extend, and deploy advanced sparsity patterns on modern inference backends such as SGLang—without modifying core model code. Vortex allows you to express novel sparse attention concisely while relying on an optimized execution engine."
   link:
     url: https://github.com/Infini-AI-Lab/vortex_torch/
     blog: https://infini-ai-lab.github.io/ai-environment-architect/
+    display: Arxiv
+  highlight: 1
+- title: "MonarchRT: Efficient Attention for Real-Time Video Generation"
+  description: We introduce MonarchRT, a method that sparsely parameterizes attention maps in video generation DiTs as Monarch matrices. Specifically, it addresses three key limitations of existing work on Monarch-style attention to make it feasible for video: (1) video dimension block alignment, (2) monotonic refinement with compute via tiled Monarch parameterization, and (3) linear iterative refinement overhead, mitigated by 1-iteration + finetuning and custom Triton kernels. Empirically, MonarchRT reaches up to 95% effective attention sparsity with no quality loss and achieves speedups over FlashAttention(-2, -3, -4) kernels in the range of 1.4–11.8×. Notably, this enables, for the first time, true real-time 16 FPS video generation with Self-Forcing on a single RTX 5090.
+  authors: Krish Agarwal, Zhuoming Chen, Cheng Luo, Yongqi Chen, Haizhong Zheng, Xun Huang, Atri Rudra, Beidi Chen
+  link:
+    url: https://arxiv.org/abs/2602.12271
+    blog: https://infini-ai-lab.github.io/MonarchRT/
     display: Arxiv
   highlight: 1
 - title: "Kinetics: Rethinking Test-Time Scaling Laws"

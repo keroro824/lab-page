@@ -34,10 +34,10 @@
   email: liuhongy21@gmail.com
   number_educ: 0
 
-- name: Krish Agarwal 
+- name: <a href="https://krishagarwal.github.io/">Krish Agarwal</a>
   photo: krish_agarwal.jpeg 
-  info: PhD Student 
-  email: krishagarwal@utexas.org
+  info: PhD Student
+  email: krisha2@andrew.cmu.edu
   number_educ: 0
 
 
